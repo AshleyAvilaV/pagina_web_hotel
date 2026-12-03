@@ -1,0 +1,222 @@
+/*portada de la ubicacion*/
+.portada-ubicacion {
+    background: linear-gradient(rgba(0, 35, 25, 0.55), rgba(0, 35, 25, 0.25)), url("../img/portada-ubicacion.jpg");
+
+    background-size: cover;
+    background-position: center;
+    min-height: 430px;
+    display: flex;
+    align-items: center;
+    padding: 60px 8%;
+}
+/*contenido de la portada*/
+.contenido-ubicacion {
+    max-width: 600px;
+    color: var(--colors-blanco1);
+}
+
+/*etiqueta de ubicacion*/
+.etiqueta-ubicacion {
+    font-size: 14px;
+    letter-spacing: 3px;
+    text-transform: uppercase;
+}
+
+/*titulo principal*/
+.portada-ubicacion h1 {
+    font-size: 52px;
+    margin: 15px 0;
+}
+
+/*descripcion*/
+.portada-ubicacion p {
+    font-size: 20px;
+    max-width: 500px;
+}
+/*diseño para celulares*/
+@media (max-width: 768px) {
+    .portada-ubicacion {
+        min-height: 350px;
+        padding: 40px 6%;
+    }
+    .portada-ubicacion h1 {
+        font-size: 32px;
+    }
+    .portada-ubicacion p {
+        font-size: 17px;
+    }
+}
+
+/*seccion de ubicacion*/
+.seccion-ubicacion {
+    padding: 60px 5%;
+}
+
+/*mapa*/
+.mapa-ubicacion {
+    width: 100%;
+    height: 100%;
+    object-fit: cover;
+    border-radius: 12px;
+}
+/*tarjeta de llegada*/
+.tarjeta-llegada {
+    background-color: var(--colors-blanco1);
+    padding: 25px;
+    border-radius: 16px;
+    height: 100%;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.10);
+    display: flex;
+    flex-direction: column;
+}
+/*titulo de la tarjeta*/
+.tarjeta-llegada h3 {
+    color: var(--colors-bosque1);
+    font-size: 26px;
+}
+
+.tarjeta-llegada h5 {
+    color: var(--colors-bosque1);
+    font-size: 18px;
+    margin-bottom: 4px;
+    }
+.tarjeta-llegada p {
+    font-size: 16px;
+}
+
+/*boton de mapa*/
+.boton-mapa {
+    display: block;
+    background-color: var(--colors-bosque2);
+    color: white;
+    text-decoration: none;
+    text-align: center;
+    padding: 12px;
+    border-radius: 30px;
+    margin-top: auto;
+}
+.boton-mapa:hover {
+    background-color: var(--colors-bosque1);
+    color: white;
+}
+/*titulo nuestra ubicacion*/
+.titulo-ubicacion {
+    text-align: center;
+    color: var(--colors-negocio3);
+    margin-bottom: 40px;
+    font-size: 32px;
+}
+/*info llegar*/
+.info-llegada {
+    display: flex;
+    gap: 12px;
+    align-items: center;
+    margin-bottom: 18px;
+}
+.info-llegada p {
+    color: var(--colors-negocio3);
+    margin: 0;
+}
+/*iconos de ubicaciion*/
+.icono-ubicacion {
+    background-color: var(--colors-blanco2);
+    color: var(--colors-bosque1);
+    padding: 12px;
+    border-radius: 50%;
+}
+
+
+
+
+/*contacto*/
+.tarjeta-contacto {
+    background-color: var(--colors-blanco1);
+    padding: 20px;
+    border-radius: 12px;
+    display: flex;
+    align-items: center;
+    gap: 15px;
+    height: 100%;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.10);
+}
+.tarjeta-contacto h5 {
+    color: var(--colors-bosque1);
+    font-size: 18px;
+    margin-bottom: 5px;
+}
+/*descripcion de las tarjetas*/
+.tarjeta-contacto p {
+    font-size: 16px;
+    margin: 0;
+}
+
+
+/*seccion de lugares cercanos*/
+.seccion-cercanos {
+    padding: 20px 5% 60px;
+}
+/*tarjetas de los lugares*/
+.tarjeta-lugar {
+    background-color: var(--colors-blanco1);
+    padding: 25px;
+    border-radius: 12px;
+    text-align: center;
+    height: 100%;
+    box-shadow: 0 4px 12px rgba(0, 0, 0, 0.10);
+}
+/*titulos de tarjetas*/
+.tarjeta-lugar h5 {
+    color: var(--colors-bosque1);
+    font-size: 18px;
+    margin-top: 15px;
+    margin-bottom: 5px;
+}
+/*descripcion de las tarjetas*/
+.tarjeta-lugar p {
+    font-size: 16px;
+    margin: 0;
+}
+
+/*seccioon de ayuda*/
+.seccion-ayuda {
+    background-color: var(--colors-bosque2);
+    color: var(--colors-blanco1);
+    padding: 35px 5%;
+}
+/*titulo de ayuda*/
+.seccion-ayuda h2 {
+    font-size: 28px;
+}
+/*descripcion de ayuda*/
+.seccion-ayuda p {
+    font-size: 18px;
+    margin-bottom: 0;
+}
+/*boton de contacto*/
+.boton-ayuda {
+    background-color: #df6800;
+    color: white;
+    padding: 12px 30px;
+    border-radius: 30px;
+}
+.boton-ayuda:hover {
+    background-color: #bd5700;
+    color: white;
+}
+
+/*seccion de ayuda */
+.seccion-ayuda {
+    background-color: var(--colors-bosque1);
+    color: white;
+    text-align: center;
+    padding: 40px 5%;
+}
+/*titulo*/
+.seccion-ayuda h2 {
+    color: white;
+    font-size: 32px;
+}
+/*descripcion*/
+.seccion-ayuda p {
+    font-size: 18px;
+}
