@@ -50,12 +50,3 @@
    border-radius: 10px;
    margin-bottom: 15px;
 }
-
-/* Pie de página */
-
-footer {
-   background-color: var(--colors-principal1);
-   color: var(--colors-blanco1);
-   text-align: center;
-   padding: 25px;
-}

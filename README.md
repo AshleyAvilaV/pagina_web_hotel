@@ -52,7 +52,6 @@ El login es simulado (no hay autenticación real). Para entrar al dashboard:
 ├── ubicacion.html
 ├── login.html          # Login → dashboard
 ├── dashboard/          # AdminLTE
-├── componentes/        # piezas HTML compartidas (header) que se cargan por AJAX
 ├── assets/             # css, js, img, vendor
 ├── data/               # JSON simulados
 ├── php/                # contacto.php
@@ -70,16 +69,15 @@ El login es simulado (no hay autenticación real). Para entrar al dashboard:
 | `ubicacion.html` | Mapa interactivo y cómo llegar. Por ahora es un marcador de posición. |
 | `login.html` | Login simulado según el Figma: valida los campos con JavaScript, compara con las credenciales de demostración y redirige al dashboard. |
 | `dashboard/index.html` | Panel de administración con AdminLTE, ChartJS y DataTables. Por ahora es un marcador de posición. |
-| `componentes/header.html` | Header compartido (navbar de Bootstrap y menú lateral en móvil). Se edita solo aquí: `main.js` lo inserta en todas las páginas excepto login y dashboard. |
 | `assets/css/` | Hojas de estilo propias (`estilos.css` con variables en `:root`, Flexbox y Grid). |
 | `assets/css/estilos.css` | Estilos globales que cargan todas las páginas: paleta y tipografías en variables (`:root`), base tipográfica y el header compartido (navbar + menú lateral). |
 | `assets/css/inicio.css` | Estilos propios de la página de Inicio. |
 | `assets/css/login.css` | Estilos del login: panel con foto, formulario, estados de los campos (válido, error, foco) y versión móvil. |
 | `assets/img/hojas-decorativas.png` | Hojas decorativas de las esquinas del header. |
 | `assets/img/login-panel.jpg` | Foto del panel izquierdo del login (volcán y piscina). |
-| `assets/js/` | Scripts propios (`main.js`, `validaciones.js`, `ajax.js`, `dashboard.js`). |
+| `assets/js/` | Scripts propios (`showMenu.js`, `validaciones.js`, `ajax.js`, `dashboard.js`). |
 | `assets/js/login.js` | Login simulado: validación de correo y contraseña, mostrar/ocultar contraseña, "Recordarme" (guarda el correo en `localStorage`), aviso de funciones no disponibles y redirección al dashboard. |
-| `assets/js/main.js` | Carga los componentes compartidos con jQuery (`$.load`) en los elementos con `data-component` y marca en el menú la página actual. |
+| `assets/js/showMenu.js` | Abre y cierra el menú del header en móvil (agrega o quita la clase `is-open`). El header está escrito directamente en cada página, así que un cambio en él se hace en todas. |
 | `assets/img/` | Imágenes optimizadas, organizadas por sección. |
 | `assets/vendor/` | Librerías externas (Bootstrap, jQuery, ChartJS, DataTables) si se usan en local en lugar de CDN. |
 | `assets/vendor/bootstrap/` | Bootstrap 5.3.8 en local: `css/bootstrap.min.css` (estilos y rejilla) y `js/bootstrap.bundle.min.js` (componentes interactivos, incluye Popper). Los `.map` solo sirven para depurar en el navegador. |
