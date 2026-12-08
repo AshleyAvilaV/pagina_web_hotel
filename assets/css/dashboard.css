@@ -97,3 +97,8 @@ h1,
 .navbar-light .navbar-nav .nav-link {
    color: var(--colors-gris2);
 }
+
+.chart-container {
+   position: relative;
+   height: 300px;
+}

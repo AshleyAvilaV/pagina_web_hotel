@@ -107,7 +107,7 @@
                   <div class="col-lg-3 col-6">
                      <div class="small-box bg-principal">
                         <div class="inner">
-                           <h3>48</h3>
+                           <h3 id="monthBookings">—</h3>
                            <p>Reservas del mes</p>
                         </div>
                         <div class="icon"><i class="fas fa-calendar-check"></i></div>
@@ -116,7 +116,7 @@
                   <div class="col-lg-3 col-6">
                      <div class="small-box bg-bosque">
                         <div class="inner">
-                           <h3>76<sup>%</sup></h3>
+                           <h3><span id="occupancyRate">—</span><sup>%</sup></h3>
                            <p>Ocupación</p>
                         </div>
                         <div class="icon"><i class="fas fa-bed"></i></div>
@@ -125,7 +125,7 @@
                   <div class="col-lg-3 col-6">
                      <div class="small-box bg-negocio">
                         <div class="inner">
-                           <h3>23</h3>
+                           <h3 id="guestsToday">—</h3>
                            <p>Huéspedes hoy</p>
                         </div>
                         <div class="icon"><i class="fas fa-users"></i></div>
@@ -134,7 +134,7 @@
                   <div class="col-lg-3 col-6">
                      <div class="small-box bg-rojo">
                         <div class="inner">
-                           <h3>12</h3>
+                           <h3 id="newInquiries">—</h3>
                            <p>Consultas nuevas</p>
                         </div>
                         <div class="icon"><i class="fas fa-envelope"></i></div>
@@ -149,11 +149,28 @@
                            <h2 class="card-title"><i class="fas fa-chart-bar mr-1"></i> Ocupación mensual</h2>
                         </div>
                         <div class="card-body">
-                           <p class="card-placeholder mb-0">Aquí va el gráfico de ChartJS.</p>
+                           <div class="chart-container">
+                              <canvas id="occupancyChart" aria-label="Gráfico de barras de ocupación mensual" role="img"></canvas>
+                           </div>
                         </div>
                      </div>
                   </section>
                   <section class="col-lg-5">
+                     <div class="card">
+                        <div class="card-header">
+                           <h2 class="card-title"><i class="fas fa-chart-pie mr-1"></i> Reservas por tipo de habitación</h2>
+                        </div>
+                        <div class="card-body">
+                           <div class="chart-container">
+                              <canvas id="roomTypesChart" aria-label="Gráfico de reservas por tipo de habitación" role="img"></canvas>
+                           </div>
+                        </div>
+                     </div>
+                  </section>
+               </div>
+
+               <div class="row">
+                  <section class="col-12">
                      <div class="card">
                         <div class="card-header">
                            <h2 class="card-title"><i class="fas fa-list mr-1"></i> Reservas recientes</h2>
@@ -176,6 +193,8 @@
    <script src="../assets/vendor/jquery/jquery.min.js"></script>
    <script src="../assets/vendor/adminlte/js/bootstrap.bundle.min.js"></script>
    <script src="../assets/vendor/adminlte/js/adminlte.min.js"></script>
+   <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.1/dist/chart.umd.min.js"></script>
+   <script src="../assets/js/dashboard.js"></script>
 </body>
 
 </html>
