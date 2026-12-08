@@ -10,6 +10,7 @@
    --colors-gris2: #6e6760;
 
    --fonts-principal1: "Lilita One", system-ui, sans-serif;
+   --fonts-secundario1: "Linden Hill", Georgia, serif;
    --fonts-dashboard1: "Source Sans 3", system-ui, sans-serif;
 }
 
@@ -37,12 +38,29 @@ h1,
    border-bottom-color: rgb(255 255 255 / 15%);
 }
 
-.brand-icon {
-   width: 33px;
-   font-size: 26px;
-   line-height: 33px;
-   text-align: center;
+.link-main-logo {
+   text-decoration: none;
+}
+
+.brand-logo {
+   display: flex;
+   flex-direction: column;
+   margin-left: 1rem;
+   margin-top: 0.5rem;
+}
+
+.brand-name {
+   font-family: var(--fonts-principal1);
+   font-size: 22px;
+   color: var(--colors-blanco2);
+   font-weight: 700;
+}
+
+.brand-subtitle {
+   font-family: var(--fonts-secundario1);
+   font-size: 14px;
    color: var(--colors-negocio5);
+   font-weight: 400;
 }
 
 .user-icon {
