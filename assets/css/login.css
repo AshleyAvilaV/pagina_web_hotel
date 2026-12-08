@@ -29,6 +29,9 @@
    width: 80%;
    transform: translateX(-50%);
    height: auto;
+   padding: 24px;
+   border-radius: var(--radius-suave1);
+   background: rgb(255 255 255 / 15%);
 }
 
 .login-text {

@@ -1,0 +1,85 @@
+const DASHBOARD_DATA = {
+   monthBookings: 130,
+   occupancyRate: 86,
+   guestsToday: 23,
+   newInquiries: 12,
+   months: ["Ene", "Feb", "Mar", "Abr", "May", "Jun", "Jul", "Ago", "Sep", "Oct", "Nov", "Dic"],
+   occupancyByMonth: [88, 85, 82, 75, 58, 62, 74, 70, 48, 45, 60, 86],
+   roomTypes: ["Estándar", "Deluxe", "Suite", "Familiar"],
+   bookingsByRoomType: [52, 34, 18, 26],
+};
+
+const COLORS = {
+   verde: "#00493d",
+   dorado: "#d6a558",
+   cafe: "#7a5a40",
+   rojo: "#b5402f",
+   blanco: "#ffffff",
+   gris: "#6e6760",
+};
+
+const renderStats = () => {
+   document.getElementById("monthBookings").textContent = DASHBOARD_DATA.monthBookings;
+   document.getElementById("occupancyRate").textContent = DASHBOARD_DATA.occupancyRate;
+   document.getElementById("guestsToday").textContent = DASHBOARD_DATA.guestsToday;
+   document.getElementById("newInquiries").textContent = DASHBOARD_DATA.newInquiries;
+};
+
+const renderOccupancyChart = () => {
+   new Chart(document.getElementById("occupancyChart"), {
+      type: "bar",
+      data: {
+         labels: DASHBOARD_DATA.months,
+         datasets: [
+            {
+               label: "Ocupación",
+               data: DASHBOARD_DATA.occupancyByMonth,
+               backgroundColor: COLORS.verde,
+               borderRadius: 6,
+            },
+         ],
+      },
+      options: {
+         maintainAspectRatio: false,
+         scales: {
+            y: { beginAtZero: true, max: 100, ticks: { callback: (value) => value + "%" } },
+            x: { grid: { display: false } },
+         },
+         plugins: {
+            legend: { display: false },
+            tooltip: { callbacks: { label: (context) => "Ocupación: " + context.parsed.y + "%" } },
+         },
+      },
+   });
+};
+
+const renderRoomTypesChart = () => {
+   new Chart(document.getElementById("roomTypesChart"), {
+      type: "doughnut",
+      data: {
+         labels: DASHBOARD_DATA.roomTypes,
+         datasets: [
+            {
+               data: DASHBOARD_DATA.bookingsByRoomType,
+               backgroundColor: [COLORS.verde, COLORS.dorado, COLORS.cafe, COLORS.rojo],
+               borderColor: COLORS.blanco,
+               borderWidth: 2,
+            },
+         ],
+      },
+      options: {
+         maintainAspectRatio: false,
+         plugins: {
+            legend: { position: "bottom" },
+            tooltip: { callbacks: { label: (context) => context.label + ": " + context.parsed + " reservas" } },
+         },
+      },
+   });
+};
+
+Chart.defaults.font.family = "Source Sans 3";
+Chart.defaults.color = COLORS.gris;
+
+renderStats();
+renderOccupancyChart();
+renderRoomTypesChart();
