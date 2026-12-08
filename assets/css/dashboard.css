@@ -1,0 +1,99 @@
+:root {
+   --colors-principal1: #00493d;
+   --colors-principal2: #003d33;
+   --colors-bosque1: #1c4500;
+   --colors-negocio4: #7a5a40;
+   --colors-negocio5: #d6a558;
+   --colors-rojo1: #b5402f;
+   --colors-blanco1: #ffffff;
+   --colors-blanco2: #f6f2ef;
+   --colors-gris2: #6e6760;
+
+   --fonts-principal1: "Lilita One", system-ui, sans-serif;
+   --fonts-dashboard1: "Source Sans 3", system-ui, sans-serif;
+}
+
+body {
+   font-family: var(--fonts-dashboard1);
+}
+
+h1,
+.card-title,
+.small-box h3,
+.brand-text {
+   font-family: var(--fonts-principal1);
+   font-weight: 400;
+}
+
+.content-wrapper {
+   background-color: var(--colors-blanco2);
+}
+
+.main-sidebar {
+   background-color: var(--colors-principal1);
+}
+
+.main-sidebar .brand-link {
+   border-bottom-color: rgb(255 255 255 / 15%);
+}
+
+.brand-icon {
+   width: 33px;
+   font-size: 26px;
+   line-height: 33px;
+   text-align: center;
+   color: var(--colors-negocio5);
+}
+
+.user-icon {
+   font-size: 34px;
+   color: var(--colors-blanco2);
+}
+
+.sidebar-dark-primary .nav-sidebar > .nav-item > .nav-link.active {
+   background-color: rgb(255 255 255 / 15%);
+   color: var(--colors-blanco1);
+   box-shadow: none;
+}
+
+.small-box.bg-principal {
+   background-color: var(--colors-principal1);
+   color: var(--colors-blanco1);
+}
+
+.small-box.bg-bosque {
+   background-color: var(--colors-bosque1);
+   color: var(--colors-blanco1);
+}
+
+.small-box.bg-negocio {
+   background-color: var(--colors-negocio4);
+   color: var(--colors-blanco1);
+}
+
+.small-box.bg-rojo {
+   background-color: var(--colors-rojo1);
+   color: var(--colors-blanco1);
+}
+
+.main-footer {
+   color: var(--colors-gris2);
+}
+
+.content-wrapper a {
+   color: var(--colors-principal1);
+}
+
+.card-placeholder,
+.breadcrumb-item.active {
+   color: var(--colors-gris2);
+}
+
+.sidebar-dark-primary .nav-sidebar > .nav-item > .nav-link,
+.sidebar-dark-primary .user-panel .info {
+   color: var(--colors-blanco2);
+}
+
+.navbar-light .navbar-nav .nav-link {
+   color: var(--colors-gris2);
+}
