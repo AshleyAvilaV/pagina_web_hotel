@@ -1,0 +1,18 @@
+[
+    {
+        "id": 1,
+        "fecha": "2026-12-11 00:44:15",
+        "nombre": "Yojan",
+        "email": "yojans065@gmail.com",
+        "asunto": "ruido",
+        "mensaje": "r"
+    },
+    {
+        "id": 2,
+        "fecha": "2026-12-11 00:44:42",
+        "nombre": "Yojan",
+        "email": "yojans065@gmail.com",
+        "asunto": "ruido",
+        "mensaje": "r"
+    }
+]
