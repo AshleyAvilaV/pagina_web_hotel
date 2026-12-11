@@ -103,3 +103,17 @@ El login es simulado (no hay autenticación real). Para entrar al dashboard:
 | Bootstrap Icons (Instagram, Facebook, WhatsApp) | Íconos de redes en el header, como SVG en línea | [icons.getbootstrap.com](https://icons.getbootstrap.com/) | MIT |
 | Hojas decorativas (`hojas-decorativas.png`) | Adorno del header | Exportada del Figma del equipo — **pendiente: confirmar el origen de la imagen** | Por confirmar |
 | Foto del login (`login-panel.jpg`) | Panel izquierdo del login | Exportada del Figma del equipo — **pendiente: confirmar el origen de la imagen** | Por confirmar |
+| Foto (`hero-hotel.jpg`) | Fondo del inicio | [Polina Kuzovkova en Unsplash](https://unsplash.com/es/fotos/TqUyvdsUAIQ) | [Licencia de Unsplash](https://unsplash.com/es/licencia) |
+| Foto (`sobre-hotel.jpg`) | Sección sobre el hotel (inicio) | [You Le en Unsplash](https://unsplash.com/es/fotos/H8PPg2wnvJA) | [Licencia de Unsplash](https://unsplash.com/es/licencia) |
+| Foto (`naturaleza.jpg`) | Tarjeta de naturaleza (inicio) | [Rikin Katyal en Unsplash](https://unsplash.com/es/fotos/IPa-v6Bir1E) | [Licencia de Unsplash](https://unsplash.com/es/licencia) |
+| Foto (`spa.jpg`) | Tarjeta de spa (inicio y servicios) | [engin akyurt en Unsplash](https://unsplash.com/es/fotos/ZbzYDboN7fg) | [Licencia de Unsplash](https://unsplash.com/es/licencia) |
+| Foto (`gastronomia.jpg`) | Tarjeta de gastronomía (inicio) | [Alfredo Burgos en Unsplash](https://unsplash.com/es/fotos/FI64E7mPW00) | [Licencia de Unsplash](https://unsplash.com/es/licencia) |
+| Foto (`portada-habitaciones.jpg`) | Portada de habitaciones | [Ahmed Rangel en Unsplash](https://unsplash.com/es/fotos/QAzk_ceFf-w) | [Licencia de Unsplash](https://unsplash.com/es/licencia) |
+| Foto (`volcan.jpg`) | Habitación Volcán | [visualsofdana en Unsplash](https://unsplash.com/es/fotos/T5pL6ciEn-I) | [Licencia de Unsplash](https://unsplash.com/es/licencia) |
+| Foto (`suite.jpg`) | Suite Arenal | [@sidathkc en Unsplash](https://unsplash.com/es/fotos/ieIVupp0lpY) | [Licencia de Unsplash](https://unsplash.com/es/licencia) |
+| Foto (`Catarata.jpg`) | Habitación Familiar Catarata | [Tran Vinh en Unsplash](https://unsplash.com/es/fotos/T0pcSrFn9Qo) | [Licencia de Unsplash](https://unsplash.com/es/licencia) |
+| Foto (`bosque.jpg`) | Habitación Bosque | [Marc Wieland en Unsplash](https://unsplash.com/es/fotos/RAXD1BlJmSs) | [Licencia de Unsplash](https://unsplash.com/es/licencia) |
+| Foto (`servicio-piscina.jpg`) | Servicio de piscina | [The Anam en Unsplash](https://unsplash.com/es/fotos/J9O3WcJ5N74) | [Licencia de Unsplash](https://unsplash.com/es/licencia) |
+| Foto (`servicio-restaurante.jpg`) | Servicio de restaurante | [Brands&People en Unsplash](https://unsplash.com/es/fotos/iFyLBKmCrmQ) | [Licencia de Unsplash](https://unsplash.com/es/licencia) |
+| Foto (`portada-ubicacion.jpg`) | Portada de ubicación | [J. Amill Santiago en Unsplash](https://unsplash.com/es/fotos/Tll9Wx9QZwE) | [Licencia de Unsplash](https://unsplash.com/es/licencia) |
+| Mapa (`mapa-ubicacion.png`) | Mapa de La Fortuna (ubicación) | Datos y teselas de [OpenStreetMap](https://www.openstreetmap.org/copyright); el marcador del hotel se agregó encima | [ODbL](https://opendatacommons.org/licenses/odbl/) — © OpenStreetMap contributors |
