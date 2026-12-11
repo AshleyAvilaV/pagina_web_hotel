@@ -12,18 +12,294 @@
   <link rel="stylesheet" href="assets/vendor/bootstrap/css/bootstrap.min.css">
   <link rel="stylesheet" href="assets/css/estilos.css">
   <link rel="stylesheet" href="assets/css/header.css">
+  <link rel="stylesheet" href="assets/css/ubicacion.css?v=2">
 </head>
 <body>
-  <header class="header-content" data-component="componentes/header.html"></header>
+  <header class="header-content">
+    <div class="d-flex align-items-center main-header justify-content-around">
+      <div class="d-flex flex-row">
+        <a class="link-main-logo" href="index.html">
+          <div class="brand-logo">
+            <span class="brand-name">Paraíso Tico</span>
+            <span class="brand-subtitle">HOTEL &amp; SPA</span>
+          </div>
+        </a>
+      </div>
+      <div class="d-flex align-items-center">
+        <div class="nav-item">
+          <a href="index.html">
+            <span class="nav-link">INICIO</span>
+          </a>
+        </div>
+        <div class="nav-item">
+          <a href="habitaciones.html">
+            <span class="nav-link">HABITACIONES</span>
+          </a>
+        </div>
+        <div class="nav-item">
+          <a href="servicios.html">
+            <span class="nav-link">SERVICIOS</span>
+          </a>
+        </div>
+        <div class="nav-item">
+          <a href="ubicacion.html">
+            <span class="nav-link">UBICACIÓN</span>
+          </a>
+        </div>
+        <div class="nav-item">
+          <a href="contacto.html">
+            <span class="nav-link">CONTACTO</span>
+          </a>
+        </div>
+
+
+        <a href="login.html" class="login-container">
+          <span class="material-symbols-rounded">
+            person
+          </span>
+          <span>Ingresar</span>
+        </a>
+
+        <div class="button-container">
+          <button class="btn btn-primary" onclick="location.href='reserva.html'">RESERVAR</button>
+        </div>
+
+        <!-- Works for mobile -->
+        <div class="menu-icon-container">
+          <span class="material-symbols-rounded menu-icon">
+            menu
+          </span>
+        </div>
+      </div>
+
+      <!-- Mobile Menu -->
+      <div class="mobile-menu">
+        <div class="mobile-menu-container">
+          <div class="nav-item">
+            <a href="index.html">
+              <span class="nav-link">INICIO</span>
+            </a>
+          </div>
+          <div class="nav-item">
+            <a href="habitaciones.html">
+              <span class="nav-link">HABITACIONES</span>
+            </a>
+          </div>
+          <div class="nav-item">
+            <a href="servicios.html">
+              <span class="nav-link">SERVICIOS</span>
+            </a>
+          </div>
+          <div class="nav-item">
+            <a href="ubicacion.html">
+              <span class="nav-link">UBICACIÓN</span>
+            </a>
+          </div>
+          <div class="nav-item">
+            <a href="contacto.html">
+              <span class="nav-link">CONTACTO</span>
+            </a>
+          </div>
+          <a href="login.html" class="login-container">
+            <span class="material-symbols-rounded">
+              person
+            </span>
+            <span>Ingresar</span>
+          </a>
+        </div>
+      </div>
+
+    </div>
+  </header>
 
   <main>
-    <h1>Ubicación</h1>
-    <p>Mapa y cómo llegar al hotel. Página en construcción (responsable: Ashley).</p>
+    <!-- portada de la ubicacion -->
+    <section class="portada-ubicacion">
+      <div class="contenido-ubicacion">
+        <span class="etiqueta-ubicacion">Ubicación</span>
+        <h1>Encuéntranos en el corazón de Costa Rica</h1>
+        <p>
+          A solo 2 km del centro de La Fortuna, entre el Parque Nacional Volcán Arenal 
+          y la Catarata La Fortuna.
+        </p>
+      </div>
+    </section>
+
+    <!-- ubicacion -->
+    <section class="seccion-ubicacion">
+      <h2 class="titulo-ubicacion">Nuestra ubicación</h2>
+      <div class="container">
+        <div class="row g-4">
+           <!-- mapa -->
+            <div class="col-md-8">
+              <img src="assets/img/mapa-ubicacion.png" class="mapa-ubicacion" alt="Mapa de La Fortuna:">
+            </div>
+
+            <!-- info de como llegar -->
+            <div class="col-md-4">
+              <div class="tarjeta-llegada">
+                <h3>¿Cómo llegar?</h3>
+                <p>
+                  <span class="material-symbols-rounded">location_on</span>
+                  A 2 km al oeste del centro de La Fortuna,
+                  San Carlos, Alajuela, Costa Rica.
+                </p>
+                <hr>
+                <div class="info-llegada">
+                  <span class="material-symbols-rounded icono-ubicacion">directions_car</span>
+                  <div>
+                    <h5>Desde San José</h5>
+                    <p>Aproximadamente 3 horas</p>
+                  </div>
+                </div>
+                <div class="info-llegada">
+                  <span class="material-symbols-rounded icono-ubicacion">flight</span>
+                  <div>
+                    <h5>Desde el aeropuerto de Liberia</h5>
+                    <p>Aproximadamente 3 horas</p>
+                  </div>
+                </div>
+                <div class="info-llegada">
+                  <span class="material-symbols-rounded icono-ubicacion">location_city</span>
+                  <div>
+                    <h5>Desde el centro de La Fortuna</h5>
+                    <p>A 2 km del centro</p>
+                  </div>
+                </div>
+                <a href="https://www.google.com/maps/search/?api=1&query=La+Fortuna+Costa+Rica"
+                  target="_blank"
+                  class="btn boton-mapa">
+                  Abrir en Google Maps
+                </a>
+
+              </div>
+           </div>
+        </div>
+      
+      <!-- tarjetas de contacto -->
+      <div class="row g-4 mt-4">
+
+          <!-- telefono -->
+          <div class="col-md-4">
+              <div class="tarjeta-contacto">
+                  <span class="material-symbols-rounded icono-ubicacion">call</span>
+                  <div>
+                      <h5>Llámanos</h5>
+                      <p>+506 1234 5678</p>
+                  </div>
+              </div>
+          </div>
+
+          <!-- correo -->
+          <div class="col-md-4">
+              <div class="tarjeta-contacto">
+                  <span class="material-symbols-rounded icono-ubicacion">mail</span>
+                  <div>
+                      <h5>Escríbenos</h5>
+                      <p>hotelparaisotico@gmail.com</p>
+                  </div>
+              </div>
+          </div>
+
+          <!-- horario de recepcion -->
+          <div class="col-md-4">
+              <div class="tarjeta-contacto">
+                  <span class="material-symbols-rounded icono-ubicacion">schedule</span>
+                  <div>
+                      <h5>Recepción</h5>
+                      <p>Abierta 24/7</p>
+                  </div>
+              </div>
+        </div>
+      </div>
+    </div>
+    </section>
+
+
+  <!-- lugares cerca de nosotros -->
+   <section class="seccion-cercanos">
+    <div class="container">
+      <h2 class="titulo-ubicacion">Cerca de nosotros</h2>
+      
+      <div class="row g-4">
+        <!-- centro de la fortuna-->
+        <div class="col-md-3">
+          <div class="tarjeta-lugar">
+            <span class="material-symbols-rounded icono-ubicacion">location_city</span> 
+              <h5>Centro de La Fortuna</h5>
+              <p>A 2 km del hotel</p>
+          </div>
+        </div>
+
+        <!-- catarata -->
+          <div class="col-md-3">
+            <div class="tarjeta-lugar">
+              <span class="material-symbols-rounded icono-ubicacion">water</span>
+                <h5>Catarata La Fortuna</h5>
+                <p>A 5 km del hotel</p>
+            </div>
+          </div>
+
+         <!-- aguas termales  -->
+        <div class="col-md-3">
+            <div class="tarjeta-lugar">
+              <span class="material-symbols-rounded icono-ubicacion">hot_tub</span>
+                <h5>Aguas Termales</h5>
+                <p>A 6 km del hotel</p>
+            </div>
+          </div>
+          
+         <!-- volcan arenal -->
+        <div class="col-md-3">
+            <div class="tarjeta-lugar">
+              <span class="material-symbols-rounded icono-ubicacion">terrain</span>
+                <h5>Volcán Arenal</h5>
+                <p>A 10 km del hotel</p>
+            </div>
+          </div>
+      </div>
+
+    </div>
+
+     
+  </section>
+
+  <!-- ayuda para llegar -->
+   <section class="seccion-ayuda">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-md-8">
+          <h2>¿Necesitas ayuda para llegar?</h2>
+          <p>
+            Nuestro equipo puede ayudarte a planificar tu traslado.
+          </p>
+        </div>
+
+        <div class="col-md-4 text-center">
+          <a href="contacto.html" class="btn boton-ayuda">Contactar al hotel</a>
+        </div>
+      </div>
+
+    </div>
+
+
+
+
+
+
+
+
   </main>
+ <!-- Pie de página -->
+   <footer class="text-center py-4">
+      <h3>Paraíso Tico Hotel & Spa</h3>
+      <p>La Fortuna, Costa Rica</p>
+      <p>&copy; 2026 Paraíso Tico. Todos los derechos reservados.</p>
+   </footer>
 
   <script src="assets/vendor/jquery/jquery.min.js"></script>
+  <script src="assets/vendor/jquery/jquery.min.js"></script>
   <script src="assets/vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
-  <script src="assets/js/main.js"></script>
   <script src="assets/js/showMenu.js"></script>
 </body>
 </html>
