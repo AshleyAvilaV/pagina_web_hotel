@@ -9,6 +9,7 @@ from datetime import datetime
 
 COMMENT_MARKER = "<!-- revision-ia -->"
 CODE_EXTENSIONS = (".html", ".htm", ".css", ".js", ".php", ".py")
+COMMENT_EXTENSIONS = (".html", ".js")
 IGNORED_PATHS = ("assets/vendor/", ".min.", "data/", "docs/", ".github/")
 HIGH_THRESHOLD = int(os.environ.get("UMBRAL_ALTO", "60"))
 AMBIGUOUS_THRESHOLD = int(os.environ.get("UMBRAL_AMBIGUO", "30"))
@@ -84,6 +85,9 @@ def get_comments(lines, extension):
     comments = []
     is_inside_block = False
 
+    if extension not in COMMENT_EXTENSIONS:
+        return comments
+
     for line in lines:
         text = line.strip()
 
@@ -92,16 +96,12 @@ def get_comments(lines, extension):
             is_inside_block = not ("*/" in text or "-->" in text)
             continue
 
-        if text.startswith("*") and extension in (".js", ".css", ".php"):
+        if text.startswith("*") and extension == ".js":
             comments.append(text)
             continue
 
-        if extension in (".js", ".php") and "//" in text and not re.search(r"https?://", text):
+        if "//" in text and not re.search(r"https?://|[\"']//", text):
             comments.append(text[text.index("//"):])
-            continue
-
-        if extension in (".py", ".php") and text.startswith("#"):
-            comments.append(text)
 
     return comments
 
@@ -115,9 +115,11 @@ def get_density(count, total):
 
 
 def score_file(base, head, file):
-    path = file["path"]
+    return score_lines(file["path"], get_added_lines(base, head, file["path"]), file["isNew"])
+
+
+def score_lines(path, lines, is_new):
     extension = get_extension(path)
-    lines = get_added_lines(base, head, path)
     total = len(lines)
 
     if total == 0:
@@ -139,7 +141,7 @@ def score_file(base, head, file):
         "modern": round(min(30, get_density(count_matches(MODERN_PATTERNS.get(extension, []), code), total) * 3)),
         "polish": round(min(20, get_density(count_matches(POLISH_PATTERNS, code), total) * 1.5)) if extension == ".html" else 0,
         "defensive": min(15, count_matches(DEFENSIVE_PATTERNS, code) * 4) if extension in (".js", ".php", ".py") else 0,
-        "bulk": (15 if total > 300 else 10 if total > 150 else 0) if file["isNew"] else 0,
+        "bulk": (15 if total > 300 else 10 if total > 150 else 0) if is_new else 0,
     }
 
     return {"path": path, "lines": total, "score": min(100, sum(signals.values())), "signals": signals}
@@ -251,7 +253,7 @@ def build_report(files, commits, commit_result):
     report.append("")
     report.append("<details><summary>Cómo se calcula</summary>")
     report.append("")
-    report.append("Cada archivo suma puntos por señales en las líneas añadidas: texto típico de respuestas de IA, comentarios con tono de tutorial o en inglés, exceso de comentarios, emojis, JSDoc, separadores decorativos, sintaxis avanzada para el nivel del curso, accesibilidad muy completa, manejo de errores defensivo y archivos grandes agregados de una vez. El índice del PR es el promedio ponderado por líneas, más puntos por commits muy grandes o hechos demasiado rápido. Si un commit menciona una herramienta de IA (por ejemplo, un `Co-Authored-By`), el índice sube al menos a " + str(AI_TRAILER_FLOOR) + " %.")
+    report.append("Cada archivo suma puntos por señales en las líneas añadidas: texto típico de respuestas de IA, comentarios (solo en HTML y JS) con tono de tutorial o en inglés, exceso de comentarios, emojis, JSDoc, separadores decorativos, sintaxis avanzada para el nivel del curso, accesibilidad muy completa, manejo de errores defensivo y archivos grandes agregados de una vez. El índice del PR es el promedio ponderado por líneas, más puntos por commits muy grandes o hechos demasiado rápido. Si un commit menciona una herramienta de IA (por ejemplo, un `Co-Authored-By`), el índice sube al menos a " + str(AI_TRAILER_FLOOR) + " %.")
     report.append("")
     report.append("</details>")
 

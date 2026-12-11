@@ -82,7 +82,7 @@ if ($_SERVER["REQUEST_METHOD"] == "POST") {
       --colores-secundario1: #da6104;
       --colores-secundario2: #c25603;
       --colores-blanco: #ffffff;
-      --colores-blanco2: #f6f2ef;
+    --colores-blanco2: #f6f2ef;
       --colores-gris1: #1f1f1f;
       --colores-gris3: #8c847d;
       --colores-rojo1: #b5402f;
