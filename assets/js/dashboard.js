@@ -6,13 +6,15 @@ const DASHBOARD_DATA = {
    months: ["Ene", "Feb", "Mar", "Abr", "May", "Jun", "Jul", "Ago", "Sep", "Oct", "Nov", "Dic"],
    occupancyByMonth: [88, 85, 82, 75, 58, 62, 74, 70, 48, 45, 60, 86],
    roomTypes: ["Estándar", "Deluxe", "Suite", "Familiar"],
-   bookingsByRoomType: [52, 34, 18, 26],
+   bookingsByRoomType: [38, 32, 18, 12],
+   incomeByMonth: [12000, 15000, 18000, 20000, 22000, 25000, 30000, 28000, 26000, 24000, 22000, 20000],
 };
 
 const COLORS = {
    verde: "#00493d",
-   dorado: "#d6a558",
-   cafe: "#7a5a40",
+   dorado: "#DA6104",
+   verderClaro: "#5D8A46",
+   cafe: "#A67A2E",
    rojo: "#b5402f",
    blanco: "#ffffff",
    gris: "#6e6760",
@@ -55,6 +57,37 @@ const renderOccupancyChart = () => {
    });
 };
 
+const renderIncomePerMonthChart = () => {
+   new Chart(document.getElementById("incomePerMonthChart"), {
+      type: "line",
+      data: {
+         labels: DASHBOARD_DATA.months,
+         datasets: [
+            {
+               label: "Ingresos",
+               data: DASHBOARD_DATA.incomeByMonth,
+               backgroundColor: COLORS.dorado,
+               borderColor: COLORS.dorado,
+               fill: false,
+            },
+         ],
+      },
+      options: {
+         maintainAspectRatio: false,
+         legend: {
+            display: false,
+         },
+         tooltips: {
+            callbacks: { label: (tooltipItem) => "Ingresos: $" + tooltipItem.yLabel },
+         },
+         scales: {
+            yAxes: [{ ticks: { beginAtZero: true, callback: (value) => "$" + value } }],
+            xAxes: [{ gridLines: { display: false } }],
+         },
+      },
+   });
+};
+
 const renderRoomTypesChart = () => {
    new Chart(document.getElementById("roomTypesChart"), {
       type: "doughnut",
@@ -63,7 +96,7 @@ const renderRoomTypesChart = () => {
          datasets: [
             {
                data: DASHBOARD_DATA.bookingsByRoomType,
-               backgroundColor: [COLORS.verde, COLORS.dorado, COLORS.cafe, COLORS.rojo],
+               backgroundColor: [COLORS.verde, COLORS.dorado, COLORS.verderClaro, COLORS.cafe],
                borderColor: COLORS.blanco,
                borderWidth: 2,
             },
@@ -87,3 +120,4 @@ Chart.defaults.global.defaultFontColor = COLORS.gris;
 renderStats();
 renderOccupancyChart();
 renderRoomTypesChart();
+renderIncomePerMonthChart();
