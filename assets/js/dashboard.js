@@ -35,19 +35,21 @@ const renderOccupancyChart = () => {
                label: "Ocupación",
                data: DASHBOARD_DATA.occupancyByMonth,
                backgroundColor: COLORS.verde,
-               borderRadius: 6,
+               borderColor: COLORS.verde,
             },
          ],
       },
       options: {
          maintainAspectRatio: false,
-         scales: {
-            y: { beginAtZero: true, max: 100, ticks: { callback: (value) => value + "%" } },
-            x: { grid: { display: false } },
+         legend: {
+            display: false,
          },
-         plugins: {
-            legend: { display: false },
-            tooltip: { callbacks: { label: (context) => "Ocupación: " + context.parsed.y + "%" } },
+         tooltips: {
+            callbacks: { label: (tooltipItem) => "Ocupación: " + tooltipItem.yLabel + "%" },
+         },
+         scales: {
+            yAxes: [{ ticks: { beginAtZero: true, max: 100, callback: (value) => value + "%" } }],
+            xAxes: [{ gridLines: { display: false } }],
          },
       },
    });
@@ -69,16 +71,18 @@ const renderRoomTypesChart = () => {
       },
       options: {
          maintainAspectRatio: false,
-         plugins: {
-            legend: { position: "bottom" },
-            tooltip: { callbacks: { label: (context) => context.label + ": " + context.parsed + " reservas" } },
+         legend: {
+            position: "bottom",
+         },
+         tooltips: {
+            callbacks: { label: (tooltipItem, data) => data.labels[tooltipItem.index] + ": " + data.datasets[0].data[tooltipItem.index] + " reservas" },
          },
       },
    });
 };
 
-Chart.defaults.font.family = "Source Sans 3";
-Chart.defaults.color = COLORS.gris;
+Chart.defaults.global.defaultFontFamily = "Source Sans 3";
+Chart.defaults.global.defaultFontColor = COLORS.gris;
 
 renderStats();
 renderOccupancyChart();

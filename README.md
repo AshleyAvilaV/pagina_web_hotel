@@ -89,7 +89,6 @@ El login es simulado (no hay autenticación real). Para entrar al dashboard:
 | `.github/scripts/revision_ia.py` | Calcula un índice (0–100 %) de posible código generado con IA a partir de señales en las líneas añadidas y en los commits del PR. Es un indicador para el revisor, no una prueba. Se puede probar en local con `python3 .github/scripts/revision_ia.py --base origin/main`. |
 | `.gitignore` | Excluye archivos del sistema, de editores y los datos generados por el formulario (`data/reservas.json`). |
 | `.gitkeep` | Archivo vacío para que Git guarde las carpetas que todavía no tienen contenido; se borra cuando la carpeta tenga archivos reales. |
-| `CLAUDE.md` | Instrucciones del proyecto para el asistente Claude Code. |
 
 ## Créditos
 

@@ -247,7 +247,7 @@ El orden sigue **lo que bloquea a qué**. Los números (`#N`) son los issues del
 
 ### Bloque A — Antes de la reunión (desbloquean todo lo demás)
 
-1. **#6 · Dorian:** subir el plan y `CLAUDE.md` al repositorio, para que todos lean el plan antes de la reunión.
+1. **#6 · Dorian:** subir el plan al repositorio, para que todos lean el plan antes de la reunión.
 2. **#5 · Ashley:** dar acceso de escritura a las 4 personas; sin esto nadie puede hacer *push*.
 3. **#2 · Todos:** escribirle al profesor/profesora (somos 4 y entregamos por GitHub). La respuesta puede tardar y afecta el alcance.
 4. **#1 · Todos:** instalar XAMPP y clonar el repositorio; Yojan lo necesita para #9.
